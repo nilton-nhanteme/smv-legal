@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMV Guards — Política de Privacidade</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0b0c;
+      --surface: #111314;
+      --border: #1e2022;
+      --text: #e8eaed;
+      --muted: #8a8f96;
+      --accent: #e5484d;
+      --accent-dim: rgba(229, 72, 77, 0.12);
+      --link: #5b9bd5;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+        'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+
+    .wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 40px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(229, 72, 77, 0.25);
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .header-text h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .header-text p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin-bottom: 40px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .meta span strong { color: var(--text); }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 24px 0 8px;
+    }
+
+    p { margin-bottom: 14px; }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    strong { color: var(--text); font-weight: 600; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0 24px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      text-align: left;
+      padding: 10px 16px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:nth-child(even) td { background: var(--surface); }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0 24px;
+      font-size: 0.9rem;
+    }
+
+    .info-card .row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+      align-items: baseline;
+    }
+
+    .info-card .row:last-child { margin-bottom: 0; }
+
+    .info-card .label {
+      color: var(--muted);
+      min-width: 90px;
+      flex-shrink: 0;
+      font-size: 0.82rem;
+    }
+
+    .info-card .value { color: var(--text); }
+
+    .footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .footer strong { color: var(--text); }
+
+    @media (max-width: 520px) {
+      .header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      h2 { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <div class="header">
+      <div class="badge">&#x1F512;</div>
+      <div class="header-text">
+        <h1>Política de Privacidade</h1>
+        <p>SMV Guards &middot; mz.co.entretech.smv.guards</p>
+      </div>
+    </div>
+
+    <div class="meta">
+      <span><strong>Última actualização:</strong> 18 de Julho de 2026</span>
+      <span><strong>Versão:</strong> 1.0.0+</span>
+      <span><strong>Desenvolvido por:</strong> Entretech, Lda.</span>
+    </div>
+
+    <h2>1. Introdução</h2>
+    <p>
+      A aplicação <strong>SMV Guards</strong> é uma ferramenta operacional destinada a vigilantes
+      e operadores de segurança privada que utilizam o sistema SMV
+      (Segurança e Monitorização de Vigilantes). Esta política explica quais os dados recolhidos,
+      como são utilizados e quais os direitos dos utilizadores.
+    </p>
+    <p>
+      O acesso à aplicação é restrito a utilizadores previamente activados por um administrador
+      da empresa contratante. A aplicação <strong>não permite registo público.</strong>
+    </p>
+
+    <hr />
+
+    <h2>2. Dados recolhidos e finalidade</h2>
+
+    <h3>2.1 Dados de localização</h3>
+    <div class="info-card">
+      <div class="row"><span class="label">Quando</span><span class="value">Durante o registo de checkpoints de ronda, quando a validação GPS está activa para o posto.</span></div>
+      <div class="row"><span class="label">O quê</span><span class="value">Coordenadas GPS (latitude e longitude) no momento do scan do QR code.</span></div>
+      <div class="row"><span class="label">Finalidade</span><span class="value">Confirmar que o vigilante está fisicamente no local do checkpoint.</span></div>
+      <div class="row"><span class="label">Controlo</span><span class="value">Opcional — configurado pelo administrador. O utilizador pode recusar a permissão de localização.</span></div>
+    </div>
+
+    <h3>2.2 Fotos e câmara</h3>
+    <div class="info-card">
+      <div class="row"><span class="label">Quando</span><span class="value">Durante o registo de checkpoints, quando a captura de fotografia está activa.</span></div>
+      <div class="row"><span class="label">O quê</span><span class="value">Fotografia tirada no momento do scan do checkpoint.</span></div>
+      <div class="row"><span class="label">Finalidade</span><span class="value">Evidência documental do cumprimento da ronda no local.</span></div>
+      <div class="row"><span class="label">Nota</span><span class="value">A câmara é também usada para leitura de QR codes de activação e de pontos de controlo.</span></div>
+    </div>
+
+    <h3>2.3 Identificadores do dispositivo e token FCM</h3>
+    <div class="info-card">
+      <div class="row"><span class="label">O quê</span><span class="value">Identificador único do dispositivo (gerado internamente pelo sistema SMV) e token de notificação push do Firebase Cloud Messaging (FCM).</span></div>
+      <div class="row"><span class="label">Finalidade</span><span class="value">Identificar o dispositivo no sistema e enviar notificações push (alertas de ronda, lembretes).</span></div>
+    </div>
+
+    <h3>2.4 Dados de uso e erros — Crashlytics</h3>
+    <div class="info-card">
+      <div class="row"><span class="label">O quê</span><span class="value">Relatórios anónimos de erros e crashes da aplicação.</span></div>
+      <div class="row"><span class="label">Finalidade</span><span class="value">Melhorar a estabilidade e qualidade da aplicação.</span></div>
+      <div class="row"><span class="label">Prestador</span><span class="value">Firebase Crashlytics (Google LLC). Dados anónimos — não identificam o utilizador. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Política do prestador &#x2192;</a></span></div>
+    </div>
+
+    <hr />
+
+    <h2>3. Dados não recolhidos</h2>
+    <p>A aplicação SMV Guards <strong>não</strong> recolhe:</p>
+    <ul>
+      <li>Nome, email ou dados de contacto pessoal do vigilante</li>
+      <li>Histórico de navegação ou dados de outras aplicações</li>
+      <li>Dados biométricos</li>
+      <li>Informação financeira</li>
+      <li>Dados para fins de publicidade ou rastreamento comercial</li>
+    </ul>
+
+    <hr />
+
+    <h2>4. Partilha de dados com terceiros</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Terceiro</th>
+            <th>Dados partilhados</th>
+            <th>Finalidade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Firebase (FCM)</strong></td>
+            <td>Token de dispositivo</td>
+            <td>Entrega de notificações push</td>
+          </tr>
+          <tr>
+            <td><strong>Google Firebase (Crashlytics)</strong></td>
+            <td>Dados anónimos de crash</td>
+            <td>Estabilidade da app</td>
+          </tr>
+          <tr>
+            <td><strong>Amazon AWS (S3)</strong></td>
+            <td>Fotos de checkpoints</td>
+            <td>Armazenamento seguro</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A Entretech não vende, aluga nem cede dados pessoais a terceiros para fins comerciais.</p>
+
+    <hr />
+
+    <h2>5. Segurança dos dados</h2>
+    <ul>
+      <li>Toda a comunicação entre a aplicação e o servidor é feita via <strong>HTTPS/TLS</strong></li>
+      <li>Os dados são armazenados em servidores com controlo de acesso restrito</li>
+      <li>Os tokens de acesso são armazenados em armazenamento seguro no dispositivo</li>
+    </ul>
+
+    <hr />
+
+    <h2>6. Retenção de dados</h2>
+    <p>
+      Os dados operacionais (rondas, checkpoints, fotos) são retidos de acordo com a política da
+      empresa contratante. O utilizador pode solicitar a eliminação dos seus dados ao administrador
+      do sistema SMV da sua empresa.
+    </p>
+
+    <hr />
+
+    <h2>7. Direitos do utilizador</h2>
+    <p>De acordo com as leis de protecção de dados aplicáveis, o utilizador tem direito a:</p>
+    <ul>
+      <li>Aceder aos seus dados registados no sistema (solicitando ao administrador)</li>
+      <li>Solicitar a correcção de dados incorrectos</li>
+      <li>Solicitar a eliminação dos seus dados</li>
+      <li>Opor-se ao tratamento dos seus dados</li>
+    </ul>
+    <p>
+      Para exercer estes direitos, contacte o administrador do sistema SMV da sua empresa
+      ou envie um email para:
+      <a href="mailto:dev.entretech@gmail.com">dev.entretech@gmail.com</a>
+    </p>
+
+    <hr />
+
+    <h2>8. Menores</h2>
+    <p>
+      A aplicação SMV Guards destina-se exclusivamente a adultos no exercício de funções
+      profissionais. Não é direccionada a menores de 18 anos.
+    </p>
+
+    <hr />
+
+    <h2>9. Alterações a esta política</h2>
+    <p>
+      Qualquer alteração significativa a esta política será comunicada através de uma actualização
+      da aplicação ou notificação ao administrador do sistema. A data de "última actualização"
+      no topo deste documento reflecte sempre a versão mais recente.
+    </p>
+
+    <hr />
+
+    <h2>10. Contacto</h2>
+    <div class="info-card">
+      <div class="row"><span class="label">Empresa</span><span class="value"><strong>Entretech, Lda.</strong></span></div>
+      <div class="row"><span class="label">Email</span><span class="value"><a href="mailto:dev.entretech@gmail.com">dev.entretech@gmail.com</a></span></div>
+      <div class="row"><span class="label">País</span><span class="value">Moçambique</span></div>
+    </div>
+
+    <div class="footer">
+      <p>
+        <strong>SMV Guards</strong> &middot; Entretech, Lda. &middot; Moçambique<br />
+        Esta política aplica-se à aplicação SMV Guards na versão 1.0.0 e superiores.
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>
